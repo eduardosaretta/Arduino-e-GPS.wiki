@@ -38,9 +38,9 @@ A mensagem utilizada neste projeto é: GPRMC
 
 ## Para transformar os dados no formato do GoogleMaps: é aplicada a conversão:
 
-1. Formato em decimal: 		dddd.dddd 		
+1. Formato em decimal: 		dddd.dddd (decimal) 		
 1. Valor em decimal: 		3002.48968 	
-1. Formato em GMS: 		gg ° mm" ss' ms 	
+1. Formato em GMS: 		gg ° mm" ss' ms 	(graus, minutos, segundos)
 1. Valor em GMS: 		30 02,48968 	
 1. Equação de conversão: 	gg + (mm,ssms / 60) 	
 1. Calculo de conversão: 	30 + (02,48968 / 60) 	
