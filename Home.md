@@ -1,4 +1,4 @@
-# Welcome to the Arduino-e-GPS wiki!
+# Welcome to the Arduino-and-GPS wiki!
 
 ![Módulo GPS](http://www.msseletronica.com/imagens/974_529.jpg)
 
